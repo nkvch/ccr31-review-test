@@ -1,0 +1,7 @@
+# Each department folder has its own reviewers. In a GitHub organization these would be
+# teams (e.g. @org/hr-skill-reviewers); a personal repository can only name users.
+*                    @nkvch
+/.claude-plugin/     @nkvch
+/.github/            @nkvch
+/plugins/hr/         @nkvch
+/plugins/rnd/        @nkvch
