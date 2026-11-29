@@ -1,9 +1,30 @@
 {
   "name": "ccr31-review-test",
-  "owner": { "name": "10Clouds CCR-31 test" },
-  "metadata": { "description": "CCR-31 test of a repository review flow for a GitHub-synced marketplace", "version": "1.0.0" },
+  "owner": {
+    "name": "10Clouds CCR-31 test"
+  },
+  "metadata": {
+    "description": "CCR-31 test of a repository review flow for a GitHub-synced marketplace",
+    "version": "1.0.0"
+  },
   "plugins": [
-    { "name": "hr-review-policy", "source": "./plugins/hr/hr-review-policy", "description": "HR department test plugin.", "version": "1.0.0" },
-    { "name": "rnd-review-tools", "source": "./plugins/rnd/rnd-review-tools", "description": "R&D department test plugin.", "version": "1.0.0" }
+    {
+      "name": "hr-review-policy",
+      "source": "./plugins/hr/hr-review-policy",
+      "description": "HR department test plugin.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "rnd-review-tools",
+      "source": "./plugins/rnd/rnd-review-tools",
+      "description": "R&D department test plugin.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "hr-new-skill",
+      "source": "./plugins/hr/hr-new-skill",
+      "description": "HR test plugin proposed through a pull request.",
+      "version": "1.0.0"
+    }
   ]
 }
